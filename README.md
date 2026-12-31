@@ -26,9 +26,9 @@ Também já trabalhei com Java, PHP e SQL.
  
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Simbio** 🔒<br/><sub>TCC</sub> | Plataforma de estudos entre alunos, com monitoria, chat em tempo real, resumos, agenda e gamificação. | React Native · Expo · Node.js · PostgreSQL |
-| **Car Assistant** 🔒<br/><sub>Em desenvolvimento</sub> | Assistente de voz para carros sem central multimídia: o celular vira a tela de música e navegação. | Kotlin · Jetpack Compose · Gemini |
-| **Gerenciador de Estoque** 🔒 | Controle de produtos e movimentações, com câmera, relatórios e um copiloto de IA para consultar o estoque. | React Native · Expo · Supabase |
+| **Simbio** <br/><sub>TCC</sub> | Plataforma de estudos entre alunos, com monitoria, chat em tempo real, resumos, agenda e gamificação. | React Native · Expo · Node.js · PostgreSQL |
+| **Car Assistant** <br/><sub>Em desenvolvimento</sub> | Assistente de voz para carros sem central multimídia: o celular vira a tela de música e navegação. | Kotlin · Jetpack Compose · Gemini |
+| **Gerenciador de Estoque**  | Controle de produtos e movimentações, com câmera, relatórios e um copiloto de IA para consultar o estoque. | React Native · Expo · Supabase |
 | [**Sereno**](https://github.com/riquesignor/weather-app)<br/><sub>Weather App</sub> | Previsão do tempo com radar de chuva, alertas e sugestões de cultivo. | React Native · Expo · TypeScript |
  
 ### Web e backend
@@ -43,8 +43,8 @@ Também já trabalhei com Java, PHP e SQL.
  
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **A.E.G.I.S** 🔒 | Assistente pessoal cliente-servidor em rede local, com voz, memória, automações e lembretes. | Python · FastAPI · PySide6 |
-| **Iris Xe Optimizer** 🔒 | Perfis de desempenho de CPU e GPU para notebooks Intel de 11ª geração, no Linux e no Windows. | Python · Shell · PowerShell |
+| **A.E.G.I.S**  | Assistente pessoal cliente-servidor em rede local, com voz, memória, automações e lembretes. | Python · FastAPI · PySide6 |
+| **Iris Xe Optimizer**  | Perfis de desempenho de CPU e GPU para notebooks Intel de 11ª geração, no Linux e no Windows. | Python · Shell · PowerShell |
 | [**Conversor Work Area**](https://github.com/riquesignor/Conversor-work-area) | Conversor de imagens (PNG, JPG e WEBP) com atalho na área de trabalho. | Python · Pillow |
  
 ---
